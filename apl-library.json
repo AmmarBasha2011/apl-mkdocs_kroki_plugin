@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_kroki_plugin",
+  "package": "mkdocs-kroki-plugin",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_kroki_plugin — مكتبة kroki للغة APL للغة APL",
+  "description": "مكتبة kroki للغة APL. كلمات عربية للغة APL تلف حزمة kroki.",
+  "entry": "mkdocs_kroki_plugin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-kroki-plugin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_kroki_plugin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_kroki_plugin"
+}
